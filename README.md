@@ -24,7 +24,7 @@ async function start() {
 
 to be te path (relative) to your file. I'm too busy to implement a proper cli, plus it make it easier to debug (no, I just don't want to bother with writing a CLI)
 
-Then, run `deno task start` and let it fill the "out" folder.
+From the `deno` folder, run `deno install` to install the npm dependencies, then run `deno task start` and let it fill the "out" folder. Deno runs TypeScript directly; the Deno version does not require `ts-node` or a separate TypeScript installation.
 
 Good, you can now go explore. Have fun.
 
